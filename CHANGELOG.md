@@ -1,0 +1,27 @@
+# CHANGELOG · jds-hub 仓库
+
+## [0.1.1] - 2026-12-14
+
+### 变更
+- 仓库由 `jds-skills` 更名为 `jds-hub`：所有 `jds-` 系列技能统一在此 monorepo 维护，
+  仓库名遵循 `jds-<具体名字>`，技能目录仍各自为 `jds-xxx`（`jds-podcast-atlas`、`jds-skill-conventions`）。
+- 同步更新 README（标题、在线演示地址、结构示意）、公开 REGISTRY 版本号、
+  `jds-skill-conventions` 的仓库名引用与版本（1.1.1）、本地 `jds-REGISTRY.md` 与发布脚本。
+- GitHub Pages 地址随仓库名更新为 https://dancingj.github.io/jds-hub/ 。
+
+### 回退
+- 在仓库 Settings 把名字改回 `jds-skills`，并把上述文件中的 `jds-hub` 改回 `jds-skills`；
+  Pages 地址会随仓库名自动更新，技能目录与内容不受影响。
+
+## [0.1.0] - 2026-12-14
+
+### 变更
+- 建立 `jds-hub` 单仓库（monorepo）作为 jds 系列技能的公开主页与唯一发布源。
+- 收录 `jds-skill-conventions` v1.1.0（含公开/本地私有分层与发布流程）与 `jds-podcast-atlas` v1.0.0（完整 references / scripts / examples）。
+- 新增 README、公开 REGISTRY、CONTRIBUTING、MIT LICENSE、.gitignore、docs/index.html 效果展示页与 docs/roadmap.md 工具包路线图。
+- 明确分层：本地私有技能只登记在本地注册表，标 `local-only`，不上传、不在公开注册表列名；公开版文档不出现私有技能名。
+- 首次公开发布至 `dancingj/jds-hub`，启用 GitHub Pages 在线演示（`main` + `/docs`）。
+
+### 回退
+- 退回空仓库：删除除 `.git` 外的全部文件；技能本体仍在本地 `~/.workbuddy/skills/` 与工作区 `atlas_案例_齐俊元160/`，不受影响。
+- 展示页可单独删除 `docs/index.html`，不影响任何技能。

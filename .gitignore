@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 临时产物
+*.log
+_tmp*
+shots/
+**/examples/minimal/样例_全景解读.html
+
+# 安装态 / 私有元数据
+_skillhub_meta.json
+*.token
+.env
