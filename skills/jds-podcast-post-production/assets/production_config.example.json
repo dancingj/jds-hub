@@ -1,0 +1,44 @@
+{
+  "language": "zh",
+  "asr_model": "small",
+  "ffmpeg": "",
+  "ffprobe": "",
+  "pause": {
+    "threshold": 0.45,
+    "min_silence_duration_ms": 250,
+    "speech_pad_ms": 400,
+    "min_gap": 0.24,
+    "crossfade_ms": 25,
+    "noise_threshold_db": -62,
+    "chest_breath_threshold_db": -57
+  },
+  "music": {
+    "enabled": null,
+    "path": "",
+    "credit": "",
+    "intro_duration": 18,
+    "outro_duration": 18,
+    "tail_after_voice": 5,
+    "fade_in": 2.8,
+    "fade_out": 3,
+    "gain": 0.22,
+    "trim_trailing_silence": true
+  },
+  "output": {
+    "i": -16,
+    "tp": -1.5,
+    "lra": 11,
+    "bitrate": "192k",
+    "sample_rate": 48000
+  },
+  "profile": {
+    "shownotes_style": "five-section",
+    "greeting": "",
+    "closing": ""
+  },
+  "metadata": {
+    "title": "",
+    "artist": "",
+    "album": ""
+  }
+}
