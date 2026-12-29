@@ -1,5 +1,15 @@
 # CHANGELOG · jds-hub 仓库
 
+## [0.2.0] - 2026-12-29
+
+### 变更
+- 新增 `jds-podcast-post-production` v1.0.0：播客录音后期 Skill（六步工作流：配置确认 → analyze → semantic_cuts → render → chapters → validate；含配乐闪避、双语 README 与作者前言、CHANGELOG）。
+- 技能目录：`skills/jds-podcast-post-production/`（SKILL.md + CHANGELOG + 双语 README + references / assets / scripts）。
+- 同步更新根 README 技能清单与仓库结构、公开 REGISTRY 版本表。
+
+### 回退
+- 删除 `skills/jds-podcast-post-production/`，并撤回根 `README.md`、`REGISTRY.md`、本文件里对应条目即可；不影响 `jds-podcast-atlas`、`jds-skill-conventions`。
+
 ## [0.1.1] - 2026-12-14
 
 ### 变更
