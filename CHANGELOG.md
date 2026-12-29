@@ -1,5 +1,16 @@
 # CHANGELOG · jds-hub 仓库
 
+## [0.2.1] - 2026-12-29
+
+### 变更
+- 仓库根 README 改为双语：默认英文 `README.md`，新增中文 `README.zh-CN.md`，两版顶部互相切换；顶部作者前言改为新的欢迎语，并删除原「jds 作者标识 / 本地私有技能不在本仓库」的说明。
+- 仓库许可证由 MIT 切换为 PolyForm Noncommercial 1.0.0：允许个人与非商业用途，商业使用与转售需另行取得作者授权（联系方式见 `LICENSE`）；同步更新双语 README 与 `docs/roadmap.md` 的许可说明。
+- `jds-podcast-post-production` 升级到 v1.0.1：双语 README 的 License 段与技能 CHANGELOG 同步为 PolyForm Noncommercial 1.0.0，`SKILL.md` 版本号升至 `1.0.1`。
+- 同步更新 `REGISTRY.md` 中 `jds-podcast-post-production` 的版本号。
+
+### 回退
+- 将 `LICENSE`、双语根 README、`docs/roadmap.md` 与技能 README / CHANGELOG / `SKILL.md` 回退到上一提交即可恢复 MIT 说明；注意已公开发布的 MIT 版本无法撤销。
+
 ## [0.2.0] - 2026-12-29
 
 ### 变更

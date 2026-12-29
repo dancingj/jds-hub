@@ -5,7 +5,7 @@
 ## Phase 1 · 技能仓库（当前，v0.1.0）
 
 - [x] 统一 `jds-` 命名与目录规范
-- [x] 单一 monorepo + 公开注册表 + 贡献指南 + MIT 许可
+- [x] 单一 monorepo + 公开注册表 + 贡献指南 + PolyForm Noncommercial 1.0.0 许可
 - [x] 首批两个技能（规范 + 播客全景解读）
 - [x] 效果展示页 `docs/index.html`（GitHub Pages 就绪）
 - [ ] 在 GitHub 创建仓库并推送、开启 Pages

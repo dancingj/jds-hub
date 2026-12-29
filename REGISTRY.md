@@ -3,6 +3,7 @@
 > 本仓库只收录**公开技能**。作者另有一批本地私有工作流技能（含字幕处理、整理稿写法、内容发布流程等），
 > 与本机项目路径、个人品牌配置绑定，**不纳入本仓库、不发布**；它们只在本地注册表里维护。
 > 命名 / 结构 / 版本约定见 [`skills/jds-skill-conventions/SKILL.md`](skills/jds-skill-conventions/SKILL.md)。
+> 许可：仓库代码与文档采用 [PolyForm Noncommercial 1.0.0](LICENSE)，允许个人及非商业使用，商业使用需取得作者授权。
 
 状态：`active` = 可直接使用；`beta` = 可用但仍在迭代；`planned` = 计划中。
 
@@ -10,7 +11,7 @@
 |---|---|---|---|---|
 | `jds-skill-conventions` | 1.1.1 | active | 自有技能的命名、目录、版本、CHANGELOG/回退与公开/私有分层规范 | 2026-12-14 |
 | `jds-podcast-atlas` | 1.0.0 | active | 长科技播客/访谈逐字稿 → 单文件全景解读 HTML（分节主线 + 术语随文解释 + 内联 SVG 可视化） | 2026-12-14，齐俊元 4 小时访谈案例 |
-| `jds-podcast-post-production` | 1.0.0 | active | 播客原始录音 → 可发布 MP3 / Shownotes / 逐字稿（Agent 语义精剪 + 脚本确定性渲染、配乐闪避、章节对齐、成片质检） | 2026-12-29，49 秒合成语音全链路回归 |
+| `jds-podcast-post-production` | 1.0.1 | active | 播客原始录音 → 可发布 MP3 / Shownotes / 逐字稿（Agent 语义精剪 + 脚本确定性渲染、配乐闪避、章节对齐、成片质检） | 2026-12-29，49 秒合成语音全链路回归 |
 
 ## 计划中（尚未进入仓库）
 
