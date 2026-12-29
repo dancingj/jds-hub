@@ -1,5 +1,15 @@
 # CHANGELOG · jds-hub 仓库
 
+## [0.2.2] - 2026-12-29
+
+### 变更
+- 从 `LICENSE`、双语 README 与 `jds-podcast-post-production` 双语 README 中移除公开邮箱，降低被爬虫抓取与垃圾邮件骚扰的风险。
+- 商业授权联系方式改为 GitHub Issue（标题 `Commercial License Inquiry`）、GitHub [@dancingj](https://github.com/dancingj) 或 X [@bensenjiang](https://x.com/bensenjiang)。
+- `jds-podcast-post-production` 升级到 v1.0.2（仅联系信息与文档变更）。
+
+### 回退
+- 将上述文件的联系方式段回退到 0.2.1 即可；不建议恢复公开个人邮箱。
+
 ## [0.2.1] - 2026-12-29
 
 ### 变更

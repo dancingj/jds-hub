@@ -1,5 +1,14 @@
 # CHANGELOG · jds-podcast-post-production
 
+## [1.0.2] - 2026-12-29
+
+### 变更
+- 移除双语 README 中的公开个人邮箱，商业授权联系方式改为 GitHub Issue（标题 `Commercial License Inquiry`）、GitHub [@dancingj](https://github.com/dancingj) 或 X [@bensenjiang](https://x.com/bensenjiang)。
+- `SKILL.md` 版本号升至 `1.0.2`（仅联系信息与文档变更，脚本与工作流未变）。
+
+### 回退
+- 退回 1.0.1：将 `SKILL.md` 版本号降回 `1.0.1`，并回退双语 README 的 License 联系段即可。
+
 ## [1.0.1] - 2026-12-29
 
 ### 变更
