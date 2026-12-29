@@ -16,6 +16,7 @@
 |---|---|---|
 | [`jds-skill-conventions`](skills/jds-skill-conventions/) | 1.1.0 | 自有技能的命名 / 结构 / 版本 / 发布规范 |
 | [`jds-podcast-atlas`](skills/jds-podcast-atlas/) | 1.0.0 | 长科技播客逐字稿 → 单文件「全景解读 HTML」：分节主线全覆盖 + 术语随文解释 + 内联 SVG 可视化 |
+| [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.0 | 播客原始录音 → 可发布 MP3 / Shownotes / 逐字稿：Agent 语义精剪 + 脚本确定性渲染（停顿收紧、配乐闪避、章节对齐、成片质检） |
 
 完整状态与版本记录见 [REGISTRY.md](REGISTRY.md)。
 
@@ -33,6 +34,8 @@ python skills/jds-podcast-atlas/scripts/build_atlas.py --dir skills/jds-podcast-
 ```
 
 `jds-podcast-atlas` 的构建与校验只用 Python 标准库；端到端渲染验证另需 `playwright` 与本机 Chrome/Edge。字段格式、写作口径、可视化规范、质量门都在它自己的 `references/` 里。
+
+`jds-podcast-post-production` 安装后可直接对 Agent 说“帮我剪这期播客”；运行需 Python ≥ 3.9、FFmpeg/FFprobe 与 `scripts/requirements.txt` 依赖，说明见它的 [`README.zh-CN.md`](skills/jds-podcast-post-production/README.zh-CN.md)（英文默认显示 [`README.md`](skills/jds-podcast-post-production/README.md)）。
 
 ## 效果展示
 
@@ -54,7 +57,8 @@ jds-hub/
 ├── CHANGELOG.md         仓库级变更记录
 ├── skills/              每个技能一个独立目录
 │   ├── jds-skill-conventions/
-│   └── jds-podcast-atlas/
+│   ├── jds-podcast-atlas/
+│   └── jds-podcast-post-production/
 └── docs/
     ├── index.html       效果展示页（GitHub Pages 就绪）
     └── roadmap.md       工具包演进路线与开源参与方式
