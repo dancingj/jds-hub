@@ -16,7 +16,7 @@ Hi, I'm Benson. This is my collection of Agent Skills, all prefixed with JDS, co
 |---|---|---|
 | [`jds-skill-conventions`](skills/jds-skill-conventions/) | 1.1.0 | Naming, structure, versioning, and release conventions for my skills |
 | [`jds-podcast-atlas`](skills/jds-podcast-atlas/) | 1.0.0 | Long tech-podcast transcript → a single-file visualized "panorama" HTML page: full section-by-section storyline, inline term explanations, and inline SVG visuals |
-| [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.1 | Raw podcast recording → publish-ready MP3 / Shownotes / transcript: semantic editing by the agent plus deterministic rendering scripts (pause tightening, music ducking, chapter alignment, release QC) |
+| [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.2 | Raw podcast recording → publish-ready MP3 / Shownotes / transcript: semantic editing by the agent plus deterministic rendering scripts (pause tightening, music ducking, chapter alignment, release QC) |
 
 For full status and version history, see [REGISTRY.md](REGISTRY.md).
 
@@ -73,6 +73,6 @@ This is a steadily maintained personal project; issues, documentation improvemen
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE): free for personal study, research, hobby projects, and other noncommercial purposes. Any commercial use (including selling, integrating into a paid product or service, or reselling modified versions) requires prior written permission from the author. For commercial licensing, contact Benson Jiang via GitHub [@dancingj](https://github.com/dancingj) or email 1532369727@qq.com.
+[PolyForm Noncommercial 1.0.0](LICENSE): free for personal study, research, hobby projects, and other noncommercial purposes. Any commercial use (including selling, integrating into a paid product or service, or reselling modified versions) requires prior written permission from the author. For commercial licensing, open a GitHub issue titled `Commercial License Inquiry` or contact Benson Jiang on GitHub [@dancingj](https://github.com/dancingj) or X [@bensenjiang](https://x.com/bensenjiang).
 
 > Note: Starting 2026-12-29, this repository's license changed from MIT to PolyForm Noncommercial 1.0.0. Versions previously released under MIT remain valid under MIT for their recipients.

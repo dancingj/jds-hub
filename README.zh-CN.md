@@ -16,7 +16,7 @@
 |---|---|---|
 | [`jds-skill-conventions`](skills/jds-skill-conventions/) | 1.1.0 | 自有技能的命名 / 结构 / 版本 / 发布规范 |
 | [`jds-podcast-atlas`](skills/jds-podcast-atlas/) | 1.0.0 | 长科技播客逐字稿 → 单文件「全景解读 HTML」：分节主线全覆盖 + 术语随文解释 + 内联 SVG 可视化 |
-| [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.1 | 播客原始录音 → 可发布 MP3 / Shownotes / 逐字稿：Agent 语义精剪 + 脚本确定性渲染（停顿收紧、配乐闪避、章节对齐、成片质检） |
+| [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.2 | 播客原始录音 → 可发布 MP3 / Shownotes / 逐字稿：Agent 语义精剪 + 脚本确定性渲染（停顿收紧、配乐闪避、章节对齐、成片质检） |
 
 完整状态与版本记录见 [REGISTRY.md](REGISTRY.md)。
 
@@ -73,6 +73,6 @@ jds-hub/
 
 ## 许可
 
-[PolyForm Noncommercial 1.0.0](LICENSE)：允许个人学习、研究、爱好项目及其他非商业用途；任何商业用途（包括销售、集成进付费产品或服务、转售修改版）需事先取得作者书面授权。商业授权请联系 Benson Jiang（GitHub [@dancingj](https://github.com/dancingj)，邮箱 1532369727@qq.com）。
+[PolyForm Noncommercial 1.0.0](LICENSE)：允许个人学习、研究、爱好项目及其他非商业用途；任何商业用途（包括销售、集成进付费产品或服务、转售修改版）需事先取得作者书面授权。商业授权请在 GitHub 提一个标题为 `Commercial License Inquiry` 的 Issue，或通过 GitHub [@dancingj](https://github.com/dancingj) / X [@bensenjiang](https://x.com/bensenjiang) 联系 Benson Jiang。
 
 > 说明：本仓库自 2026-12-29 起从此前的 MIT 协议切换为 PolyForm Noncommercial 1.0.0；此前已按 MIT 发布的版本对其接收者仍然有效。
