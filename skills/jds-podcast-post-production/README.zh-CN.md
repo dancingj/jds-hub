@@ -332,4 +332,4 @@ jds-hub/
 
 ## License
 
-MIT，见仓库根目录 [LICENSE](../../LICENSE)。
+[PolyForm Noncommercial 1.0.0](../../LICENSE)：允许个人学习、研究、爱好项目及其他非商业用途；商业使用、集成进付费产品或服务以及转售需另行取得作者授权。商业授权请联系 Benson Jiang（GitHub [@dancingj](https://github.com/dancingj)，邮箱 1532369727@qq.com）。
