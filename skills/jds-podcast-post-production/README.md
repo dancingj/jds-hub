@@ -282,4 +282,4 @@ Issues and PRs are welcome. When you change editing rules, update `references/ed
 
 ## License
 
-MIT, see [LICENSE](../../LICENSE).
+[PolyForm Noncommercial 1.0.0](../../LICENSE). Free for personal and other noncommercial use; commercial use, paid products or services, and resale require a separate commercial license from the author. For commercial licensing, contact Benson Jiang via GitHub [@dancingj](https://github.com/dancingj) or email 1532369727@qq.com.
