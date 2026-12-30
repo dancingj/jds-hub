@@ -1,0 +1,37 @@
+<html style="margin:0;padding:0;">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jds-explain SVG 图示骨架</title>
+<!--
+  jds-explain 骨架 · 复制本文件后改标题、节点与文案即可。
+  · 画布 viewBox="0 0 720 H"，宽高比随内容高度 H 调整；卡底 rect 高 = H - 2。
+  · 文字宽度估算：中文字数 × 字号 + 24 ≤ 盒宽；改完跑 python scripts/check_svg.py <file>。
+  · 一图一义；图内只放短标签，不搬句子。
+-->
+<div style="max-width:860px;margin:6px 0;">
+<svg viewBox="0 0 720 240" role="img" aria-label="三步链路图示骨架" style="width:100%;height:auto;display:block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;">
+  <defs>
+    <marker id="starter-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A5A3C"/></marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="238" rx="18" fill="#FBF6EF" stroke="#E8D9C4" stroke-width="1.5"/>
+
+  <text x="24" y="38" font-size="14" fill="#6A5948">把这里换成你的结论句：这张图在讲一个什么关系</text>
+
+  <rect x="24" y="74" width="200" height="50" rx="10" fill="#FFFDF9" stroke="#D8C4A8"/>
+  <text x="124" y="105" text-anchor="middle" font-size="14.5" fill="#2C2118">起点 · 输入</text>
+
+  <line x1="228" y1="99" x2="248" y2="99" stroke="#7A5A3C" stroke-width="2" marker-end="url(#starter-arrow)"/>
+
+  <rect x="254" y="74" width="200" height="50" rx="10" fill="#F7E1CE" stroke="#D9A47C"/>
+  <text x="354" y="105" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7A3D12">关键机制或动作</text>
+
+  <line x1="458" y1="99" x2="478" y2="99" stroke="#7A5A3C" stroke-width="2" marker-end="url(#starter-arrow)"/>
+
+  <rect x="484" y="74" width="200" height="50" rx="10" fill="#DDEEE5" stroke="#9FC3B1"/>
+  <text x="584" y="105" text-anchor="middle" font-size="14.5" fill="#1F5A49">结果 · 结论</text>
+
+  <text x="360" y="170" text-anchor="middle" font-size="13.5" fill="#6A5948">读法：沿着箭头从左往右——起点经过机制，得到结果。</text>
+  <text x="360" y="214" text-anchor="middle" font-size="13" fill="#8A735C">骨架说明：改节点文案与坐标，保持字号 ≥ 13.5</text>
+</svg>
+</div>
+</html>
