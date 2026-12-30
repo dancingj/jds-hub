@@ -1,5 +1,16 @@
 # CHANGELOG · jds-hub 仓库
 
+## [0.3.0] - 2026-12-30
+
+### 变更
+- 新增 `jds-explain` v1.0.0：零前置讲解 Skill（模型无关，豆包 / Codex / WorkBuddy / Claude Code 等均可使用）。`SKILL.md` + 4 份 references（自包含规则、配图触发、SVG 规范、宿主适配）+ `assets/svg-starter.html` + `scripts/check_svg.py`（标准库 SVG 文字溢出检查）+ 双语 README + CHANGELOG。
+- 新增展示页 `docs/agent-eval/index.html`（`jds-explain` 的完整成片）：《到底什么是评测 · Agent 评测五讲》，按五章目录展开，6 张内联 SVG，单文件离线可开；在线地址 https://dancingj.github.io/jds-hub/agent-eval/ 。
+- 更新根 `README.md` / `README.zh-CN.md`：技能清单加入 `jds-explain` 1.0.0，快速开始补一句用法，效果展示加入 Agent 评测示例页，仓库结构补上 `jds-explain/` 与 `docs/agent-eval/`。
+- 更新公开 `REGISTRY.md`：新增 `jds-explain` 1.0.0 行。
+
+### 回退
+- 删除 `skills/jds-explain/` 与 `docs/agent-eval/`，并把根 `README.md`、`README.zh-CN.md`、`REGISTRY.md`、本文件回退到 0.2.2 提交即可；不影响其他技能与展示页。
+
 ## [0.2.2] - 2026-12-29
 
 ### 变更

@@ -17,6 +17,7 @@ Hi, I'm Benson. This is my collection of Agent Skills, all prefixed with JDS, co
 | [`jds-skill-conventions`](skills/jds-skill-conventions/) | 1.1.0 | Naming, structure, versioning, and release conventions for my skills |
 | [`jds-podcast-atlas`](skills/jds-podcast-atlas/) | 1.0.0 | Long tech-podcast transcript → a single-file visualized "panorama" HTML page: full section-by-section storyline, inline term explanations, and inline SVG visuals |
 | [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.2 | Raw podcast recording → publish-ready MP3 / Shownotes / transcript: semantic editing by the agent plus deterministic rendering scripts (pause tightening, music ducking, chapter alignment, release QC) |
+| [`jds-explain`](skills/jds-explain/) | 1.0.0 | Zero-prereq explainer: turn an article, a table of contents or a concept into one self-contained answer — every borrowed analogy and term unpacked in place, with inline SVG diagrams exactly where structure starts to matter; model-agnostic across agents |
 
 For full status and version history, see [REGISTRY.md](REGISTRY.md).
 
@@ -37,14 +38,20 @@ python skills/jds-podcast-atlas/scripts/build_atlas.py --dir skills/jds-podcast-
 
 Once installed, `jds-podcast-post-production` lets you tell the agent "help me edit this podcast episode"; it requires Python ≥ 3.9, FFmpeg/FFprobe, and the packages in `scripts/requirements.txt`. See its [README.md](skills/jds-podcast-post-production/README.md) (default) or [README.zh-CN.md](skills/jds-podcast-post-production/README.zh-CN.md) (Chinese).
 
+`jds-explain` is pure Markdown + inline SVG: copy the folder in and ask "按这个目录给我讲讲，到底什么是 X". Its worked example is [`docs/agent-eval/index.html`](docs/agent-eval/index.html); `python skills/jds-explain/scripts/check_svg.py <file.html>` validates inline SVG text overflow with the standard library only.
+
 ## Demo
 
-[`docs/index.html`](docs/index.html) is a real output example from `jds-podcast-atlas`: the 4-hour Zhang Xiaojun × Qi Junyuan interview (272 minutes, 64 sections, 54 terms, 19 inline SVGs).
+**Podcast panorama.** [`docs/index.html`](docs/index.html) is a real output example from `jds-podcast-atlas`: the 4-hour Zhang Xiaojun × Qi Junyuan interview (272 minutes, 64 sections, 54 terms, 19 inline SVGs).
 
 - **Live demo**: https://dancingj.github.io/jds-hub/
-- A single file with no external dependencies that opens offline — just open `docs/index.html` in a browser.
-- GitHub Pages is enabled for this repository (`main` branch + `/docs` folder).
-- This page is **interpretation and visualization**, not a transcript reprint; quoted text and material sources are credited in the footer. Large source materials such as raw transcripts and web snapshots are not included in this repository.
+
+**What is Agent evaluation.** [`docs/agent-eval/index.html`](docs/agent-eval/index.html) is the worked example bundled with `jds-explain`: a five-chapter walkthrough of Agent evaluation, following a Chinese table of contents, with 6 inline SVG figures.
+
+- **Live demo**: https://dancingj.github.io/jds-hub/agent-eval/
+- Quoted lines and material sources are credited in the page footer.
+
+Both pages are single files with no external dependencies that open offline — just open them in a browser. GitHub Pages is enabled for this repository (`main` branch + `/docs` folder). They are **interpretation and visualization**, not transcript reprints; large source materials such as raw transcripts and web snapshots are not included in this repository.
 
 ## Repository layout
 
@@ -59,9 +66,11 @@ jds-hub/
 ├── skills/              One self-contained folder per skill
 │   ├── jds-skill-conventions/
 │   ├── jds-podcast-atlas/
-│   └── jds-podcast-post-production/
+│   ├── jds-podcast-post-production/
+│   └── jds-explain/
 └── docs/
     ├── index.html       Demo page (GitHub Pages ready)
+    ├── agent-eval/      Demo page for jds-explain (GitHub Pages ready)
     └── roadmap.md       Toolkit roadmap and how to get involved
 ```
 

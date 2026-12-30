@@ -17,6 +17,7 @@
 | [`jds-skill-conventions`](skills/jds-skill-conventions/) | 1.1.0 | 自有技能的命名 / 结构 / 版本 / 发布规范 |
 | [`jds-podcast-atlas`](skills/jds-podcast-atlas/) | 1.0.0 | 长科技播客逐字稿 → 单文件「全景解读 HTML」：分节主线全覆盖 + 术语随文解释 + 内联 SVG 可视化 |
 | [`jds-podcast-post-production`](skills/jds-podcast-post-production/) | 1.0.2 | 播客原始录音 → 可发布 MP3 / Shownotes / 逐字稿：Agent 语义精剪 + 脚本确定性渲染（停顿收紧、配乐闪避、章节对齐、成片质检） |
+| [`jds-explain`](skills/jds-explain/) | 1.0.0 | 零前置讲解：把一篇文章、一份目录或一个概念讲成「只看这一条回答就够」的自包含内容——借用的每个比喻与术语原地补课，在结构难点处配内联 SVG 图示；模型无关，各家 Agent 通用 |
 
 完整状态与版本记录见 [REGISTRY.md](REGISTRY.md)。
 
@@ -37,14 +38,20 @@ python skills/jds-podcast-atlas/scripts/build_atlas.py --dir skills/jds-podcast-
 
 `jds-podcast-post-production` 安装后可直接对 Agent 说“帮我剪这期播客”；运行需 Python ≥ 3.9、FFmpeg/FFprobe 与 `scripts/requirements.txt` 依赖，说明见它的 [`README.zh-CN.md`](skills/jds-podcast-post-production/README.zh-CN.md)（英文默认显示 [`README.md`](skills/jds-podcast-post-production/README.md)）。
 
+`jds-explain` 只用 Markdown 与内联 SVG：把目录复制进去，直接说「按这个目录给我讲讲，到底什么是 X」。完整示例见 [`docs/agent-eval/index.html`](docs/agent-eval/index.html)；`python skills/jds-explain/scripts/check_svg.py <file.html>` 可用标准库检查内联 SVG 的文字溢出。
+
 ## 效果展示
 
-[`docs/index.html`](docs/index.html) 是 `jds-podcast-atlas` 的真实产出示例：张小珺 × 齐俊元 4 小时访谈（272 分钟 / 64 节 / 54 术语 / 19 张内联 SVG）。
+**播客全景解读。** [`docs/index.html`](docs/index.html) 是 `jds-podcast-atlas` 的真实产出示例：张小珺 × 齐俊元 4 小时访谈（272 分钟 / 64 节 / 54 术语 / 19 张内联 SVG）。
 
 - **在线演示**：https://dancingj.github.io/jds-hub/
-- 单文件、无外部依赖、可离线打开，直接用浏览器打开 `docs/index.html` 即可。
-- 本仓库已启用 GitHub Pages（`main` 分支 + `/docs` 目录）。
-- 该页是**解读与可视化**，不是逐字稿转载；引号内文字与素材来源已在页脚注明。原始逐字稿、网页快照等大体积素材不进本仓库。
+
+**到底什么是 Agent 评测。** [`docs/agent-eval/index.html`](docs/agent-eval/index.html) 是 `jds-explain` 自带的完整示例：按一份五章中文目录讲透 Agent 评测，配 6 张内联 SVG 图。
+
+- **在线演示**：https://dancingj.github.io/jds-hub/agent-eval/
+- 引号内文字与素材来源已在页脚注明。
+
+两个页面都是单文件、无外部依赖、可离线打开，直接用浏览器打开即可。本仓库已启用 GitHub Pages（`main` 分支 + `/docs` 目录）。两页都是**解读与可视化**，不是逐字稿转载；原始逐字稿、网页快照等大体积素材不进本仓库。
 
 ## 仓库结构
 
@@ -59,9 +66,11 @@ jds-hub/
 ├── skills/              每个技能一个独立目录
 │   ├── jds-skill-conventions/
 │   ├── jds-podcast-atlas/
-│   └── jds-podcast-post-production/
+│   ├── jds-podcast-post-production/
+│   └── jds-explain/
 └── docs/
     ├── index.html       效果展示页（GitHub Pages 就绪）
+    ├── agent-eval/      jds-explain 效果展示页（GitHub Pages 就绪）
     └── roadmap.md       工具包演进路线与开源参与方式
 ```
 
